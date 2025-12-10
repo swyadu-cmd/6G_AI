@@ -600,9 +600,11 @@ The authors would like to thank the open-source community for the excellent tool
 
 **Authors' Information**
 
-*[Your Name]* is a graduate student in the Department of Electrical Engineering, specializing in wireless communications and machine learning for 6G networks.
+*[Abhishek Kumar]* is a graduate student in the Department of AI and automation.
+*[Sara Ghanbari]* is a graduate student in the Department of AI and automation.
 
-*Contact:* [your.email@university.edu]
+*Contact:* [abhishek.kumar@student.hv.se]
+*Contact:* [abhishek.kumar@student.hv.se]
 
 ---
 
@@ -617,3 +619,4 @@ The authors would like to thank the open-source community for the excellent tool
 - IEEE International Conference on Communications (ICC)
 - IEEE Wireless Communications and Networking Conference (WCNC)
 - ACM MobiCom
+
