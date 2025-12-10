@@ -562,7 +562,7 @@ The transition from 5G to 6G is not merely about faster speeds or lower latencyâ
 
 ## ACKNOWLEDGMENT
 
-The authors would like to thank the open-source community for the excellent tools and libraries that made this research possible, particularly the sentence-transformers, TensorFlow, and scikit-image projects.
+The authors would like to thank the Professor Amit Mishra ,open-source community for the excellent tools and libraries that made this research possible, particularly the sentence-transformers, TensorFlow, and scikit-image projects.
 
 ---
 
@@ -619,4 +619,5 @@ The authors would like to thank the open-source community for the excellent tool
 - IEEE International Conference on Communications (ICC)
 - IEEE Wireless Communications and Networking Conference (WCNC)
 - ACM MobiCom
+
 
